@@ -375,14 +375,14 @@ body.no-fs .icon-btn.gear { right: calc(18px + var(--sar)); }
 
 /* ---- phones, portrait: stack h / m / s vertically, mode buttons in a bottom bar ---- */
 @media (max-width: 640px) and (orientation: portrait) {
-   :root { --bar-b: max(14px, calc(var(--sab) + 10px)); --gap: 24px; --cw: min(72vw, calc((100vh - 279px - var(--sat) - var(--sab)) / 3)); }
-  @supports (height: 100dvh) { :root { --cw: min(72vw, calc((100dvh - 279px - var(--sat) - var(--sab)) / 3)); } }
+    :root { --bar-b: max(14px, calc(var(--sab) + 10px)); --gap: 16px; --cw: min(80vw, calc((100vh - 254px - var(--sat) - var(--sab)) / 3)); }
+  @supports (height: 100dvh) { :root { --cw: min(80vw, calc((100dvh - 254px - var(--sat) - var(--sab)) / 3)); } }
   .clock { flex-direction: column; }
   .status { margin-top: calc(var(--cw) * 0.12); }
   .tag { font-size: calc(var(--cw) * 0.058); left: calc(var(--cw) * 0.05); }
 
   /* clock sits between the top icons and the bottom bar */
-  .stage { padding: calc(52px + var(--sat)) 0 calc(150px + var(--sab)); }
+    .stage { padding: calc(52px + var(--sat)) 0 calc(140px + var(--sab)); }
 
   /* bottom bar: the 5 mode buttons */
   .modes { top: auto; bottom: var(--bar-b); left: 0; right: 0; transform: none;
