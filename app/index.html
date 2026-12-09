@@ -375,8 +375,8 @@ body.no-fs .icon-btn.gear { right: calc(18px + var(--sar)); }
 
 /* ---- phones, portrait: stack h / m / s vertically, mode buttons in a bottom bar ---- */
 @media (max-width: 640px) and (orientation: portrait) {
-  :root { --bar-b: max(14px, calc(var(--sab) + 10px)); --cw: min(58vw, calc((100vh - 245px) / 3.45)); }
-  @supports (height: 100dvh) { :root { --cw: min(58vw, calc((100dvh - 245px) / 3.45)); } }
+  :root { --bar-b: max(14px, calc(var(--sab) + 10px)); --gap: 12px; --cw: min(72vw, calc((100vh - 271px - var(--sat) - var(--sab)) / 3)); }
+  @supports (height: 100dvh) { :root { --cw: min(72vw, calc((100dvh - 271px - var(--sat) - var(--sab)) / 3)); } }
   .clock { flex-direction: column; }
   .status { margin-top: calc(var(--cw) * 0.12); }
   .tag { font-size: calc(var(--cw) * 0.058); left: calc(var(--cw) * 0.05); }
